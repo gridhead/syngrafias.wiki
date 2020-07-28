@@ -1,0 +1,1 @@
+[**Syngrafias**](https://github.com/t0xic0der/syngrafias/) by [**t0xic0der**](https://github.com/t0xic0der/) - Give stars if you find the repository useful and fork to contribute
