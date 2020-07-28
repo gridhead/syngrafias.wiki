@@ -1,4 +1,4 @@
-# Welcome to the syngrafias wiki!
+# Welcome to the Syngrafias wiki!
 
 ## Introduction
 <p align="justify">
