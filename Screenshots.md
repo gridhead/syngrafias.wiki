@@ -1,6 +1,3 @@
-## Create and destroy editing cells at ease
-![](https://raw.githubusercontent.com/t0xic0der/syngrafias/master/pictures/masterpc.png)
-
 ## Collaborate in a synchronized manner
 ![](https://raw.githubusercontent.com/t0xic0der/syngrafias/master/pictures/collabnt.png)
 
@@ -12,3 +9,6 @@
 
 ## Created by an ambitious team
 ![](https://raw.githubusercontent.com/t0xic0der/syngrafias/master/pictures/starteam.png)
+
+## Intuitive server-side theming engine
+![](https://raw.githubusercontent.com/t0xic0der/syngrafias/master/pictures/themable.png)
