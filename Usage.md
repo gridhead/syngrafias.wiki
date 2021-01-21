@@ -1,5 +1,3 @@
-*This is a preview documentation for `fomantic-and-asciidocs` branch*
-
 1. Install `python3` and `pip` with your GNU/Linux distribution-specific package managers.
 2. Install and upgrade **virtualenv** if not already done.
     ```shell script
